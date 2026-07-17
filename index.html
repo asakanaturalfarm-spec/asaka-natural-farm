@@ -74,12 +74,12 @@
             </div>
         </div>
 
-        <!-- 最新ニュース（HTML直書き・1件。日付・タイトル・href を差し替えて更新） -->
-        <aside class="hero-news" aria-label="最新のお知らせ">
-            <a href="https://note.com/asaka_natural/n/nf1dfb04cfdd9" class="hero-news-link" target="_blank" rel="noopener noreferrer">
-                <time class="hero-news-date" datetime="2025-11-27">2025.11.27</time>
+        <!-- 最新ニュース（note RSS から自動取得。js/hero-news.js） -->
+        <aside class="hero-news" aria-label="最新のお知らせ" data-note-feed hidden>
+            <a href="https://note.com/asaka_natural" class="hero-news-link" target="_blank" rel="noopener noreferrer">
+                <time class="hero-news-date" datetime=""></time>
                 <span class="hero-news-divider" aria-hidden="true"></span>
-                <span class="hero-news-title">持続可能な農業 - 土と種から未来をつくる</span>
+                <span class="hero-news-title"></span>
             </a>
         </aside>
     </section>
@@ -255,5 +255,6 @@
         <p class="footer-copy">© ASAKA NATURAL FARM</p>
     </div>
 </footer>
+<script src="js/hero-news.js" defer></script>
 </body>
 </html>

@@ -15,7 +15,14 @@
 
 ## 最新ニュース（FV）
 
-`index.html` 内の `.hero-news` ブロックを編集すると、FV 下部のお知らせ1件を更新できます（`href` / `datetime` / 表示日付 / タイトル）。
+FV 下部のお知らせ1件は、[note の RSS](https://note.com/asaka_natural/rss) から自動取得して表示します。
+
+| パス | 役割 |
+|------|------|
+| `api/latest-note.js` | Vercel サーバーレス関数（RSS 取得・JSON 返却） |
+| `js/hero-news.js` | フロント側で API を呼び出し、`.hero-news` を更新 |
+
+RSS は最大1時間キャッシュされます。取得に失敗した場合は note プロフィールへのリンクを表示します。
 
 ## GitHub への反映
 
