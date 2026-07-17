@@ -24,6 +24,17 @@ FV 下部のお知らせ1件は、[note の RSS](https://note.com/asaka_natural/
 
 RSS は最大1時間キャッシュされます。取得に失敗した場合は note プロフィールへのリンクを表示します。
 
+## おすすめの野菜（BASE）
+
+「おすすめの野菜」4枚は、[BASE ショップ](https://asakanatural.base.shop/) の表示順先頭4件から画像・タイトル・商品リンクを自動取得して差し替えます。レイアウト・デザインは変更しません。
+
+| パス | 役割 |
+|------|------|
+| `api/latest-products.js` | Vercel サーバーレス関数（ショップ HTML 解析・JSON 返却） |
+| `js/food-products.js` | フロント側で API を呼び出し、`.home-food-card` を更新 |
+
+取得結果は最大1時間キャッシュされます。失敗時は HTML に書かれた固定表示をそのまま残します。
+
 ## GitHub への反映
 
 このフォルダは GitHub リポジトリ（`asakanaturalfarm-spec/asaka-natural-farm`）と直接連携しています。
